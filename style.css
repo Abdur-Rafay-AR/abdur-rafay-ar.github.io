@@ -484,6 +484,7 @@ h1, h2, h3, h4 { font-weight: 500; line-height: 1.15; letter-spacing: -.015em; }
   width: 100%;
   aspect-ratio: 4 / 5;
   object-fit: cover;
+  object-position: 50% 18%;
   border-radius: var(--r-lg);
   border: 1px solid var(--line);
   filter: saturate(.92);
@@ -728,6 +729,9 @@ h1, h2, h3, h4 { font-weight: 500; line-height: 1.15; letter-spacing: -.015em; }
   color: var(--accent-ink);
 }
 .contrib__links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--s-4);
   margin-top: auto;
   padding-top: var(--s-3);
 }

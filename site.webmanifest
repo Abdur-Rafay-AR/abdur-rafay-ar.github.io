@@ -1,7 +1,7 @@
 {
   "name": "Abdur Rafay, AI Engineer",
   "short_name": "Abdur Rafay",
-  "description": "AI Engineer building production voice agents, multi-agent systems, and the infrastructure that runs them.",
+  "description": "AI Engineer specializing in multi-agent systems, agent infrastructure, and real-time voice pipelines in Python and TypeScript.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",

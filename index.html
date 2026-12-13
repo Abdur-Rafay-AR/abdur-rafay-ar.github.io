@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 
 <title>Abdur Rafay | AI Engineer: multi-agent systems &amp; agent infrastructure</title>
-<meta name="description" content="Abdur Rafay is an AI Engineer specializing in multi-agent systems, agent infrastructure, and real-time voice pipelines.">
+<meta name="description" content="Abdur Rafay is an AI Engineer specializing in multi-agent systems, agent infrastructure, and real-time voice pipelines in Python and TypeScript.">
 <meta name="author" content="Abdur Rafay">
 <meta name="robots" content="index, follow">
 <meta name="color-scheme" content="dark light">
@@ -18,14 +18,14 @@
 <meta property="og:locale" content="en_US">
 <meta property="og:url" content="https://abdur-rafay-ar.github.io/">
 <meta property="og:title" content="Abdur Rafay | AI Engineer">
-<meta property="og:description" content="AI Engineer specializing in multi-agent systems, agent infrastructure, and real-time voice pipelines.">
+<meta property="og:description" content="AI Engineer specializing in multi-agent systems, agent infrastructure, and real-time voice pipelines in Python and TypeScript.">
 <meta property="og:image" content="https://abdur-rafay-ar.github.io/assets/og-card.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Abdur Rafay, AI Engineer: I build multi-agent systems and the infrastructure behind them">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Abdur Rafay | AI Engineer">
-<meta name="twitter:description" content="AI Engineer specializing in multi-agent systems, agent infrastructure, and real-time voice pipelines.">
+<meta name="twitter:description" content="AI Engineer specializing in multi-agent systems, agent infrastructure, and real-time voice pipelines in Python and TypeScript.">
 <meta name="twitter:image" content="https://abdur-rafay-ar.github.io/assets/og-card.png">
 <meta name="twitter:image:alt" content="Abdur Rafay, AI Engineer">
 
@@ -90,14 +90,14 @@
       "name": "Abdur Rafay",
       "url": "https://abdur-rafay-ar.github.io/",
       "jobTitle": "AI Engineer",
-      "description": "AI Engineer building multi-agent systems, agent infrastructure, and real-time voice pipelines",
+      "description": "AI Engineer building multi-agent systems, agent infrastructure, and real-time voice pipelines in Python and TypeScript",
       "image": "https://abdur-rafay-ar.github.io/assets/pfp.jpg",
       "email": "abdurrafay.tech@gmail.com",
       "knowsLanguage": ["en", "ur"],
       "alumniOf": { "@type": "EducationalOrganization", "name": "Bahria University" },
       "affiliation": { "@type": "EducationalOrganization", "name": "Bahria University" },
       "address": { "@type": "PostalAddress", "addressLocality": "Islamabad", "addressCountry": "PK" },
-      "knowsAbout": ["Artificial Intelligence","Voice Agents","Real-Time Audio Streaming","Voice Activity Detection","Agent Infrastructure","Multi-Agent Systems","LLMs","RAG Pipelines","LangChain","Model Context Protocol","Python","FastAPI","AWS","Google Cloud","CI/CD","Docker","TensorFlow","PyTorch"],
+      "knowsAbout": ["Artificial Intelligence","Multi-Agent Systems","Agent Infrastructure","Voice Agents","Real-Time Audio Streaming","Voice Activity Detection","LLMs","RAG Pipelines","LangChain","LangGraph","CrewAI","Model Context Protocol","Python","TypeScript","FastAPI","WebSockets","Deepgram","SQLite","AST Static Analysis","AWS","Azure","CI/CD","Docker","pytest","TensorFlow","PyTorch"],
       "sameAs": [
         "https://www.linkedin.com/in/abdur-rafay-ar/",
         "https://github.com/Abdur-Rafay-AR",
@@ -180,10 +180,10 @@
         </h1>
 
         <p class="hero__lede">
-          I'm Abdur Rafay, an AI Engineer based in Islamabad. I design and ship <strong>multi-agent systems and agent infrastructure</strong>:
-          autonomous planning loops, local time-travel debugging, persistent memory, and <strong>real-time voice pipelines</strong>.
-          I own the CI/CD and cloud stack underneath them too.
-          <span class="hero__lede-sub">Author of Athar, Relay, and ai-cache on PyPI.</span>
+          I'm Abdur Rafay, an AI Engineer based in Islamabad. I design and ship <strong>multi-agent systems, agent infrastructure, and real-time voice pipelines</strong> in Python and TypeScript:
+          time-travel debugging, local LLM caching, MCP security tooling, and autonomous planning loops.
+          I own the Docker, CI/CD, and cloud stack underneath them too.
+          <span class="hero__lede-sub">Author of Athar, ai-cache (4.9k+ PyPI downloads), Relay &amp; KernelDoc · mcpie on npm · Upstream to Arize Phoenix &amp; IBM Docling.</span>
         </p>
 
         <div class="hero__actions">
@@ -210,7 +210,7 @@
       </div>
 
       <figure class="hero__portrait">
-        <img src="assets/pfp.jpg" alt="Abdur Rafay" width="638" height="689" fetchpriority="high" decoding="async">
+        <img src="assets/pfp.jpg" alt="Abdur Rafay" width="374" height="667" fetchpriority="high" decoding="async">
         <figcaption>
           <span>Islamabad, Pakistan</span>
           <span>UTC+5 · replies within 24h</span>
@@ -220,9 +220,9 @@
 
     <dl class="facts" aria-label="At a glance">
       <div><dt>Now</dt><dd>Available for hire · Open to full-time &amp; contracts</dd></div>
-      <div><dt>Focus</dt><dd>Multi-agent systems · Agent infrastructure · Voice AI</dd></div>
-      <div><dt>Also owns</dt><dd>CI/CD · AWS · GCP</dd></div>
-      <div><dt>Studying</dt><dd>BS AI, Bahria University (BUIC E-8)</dd></div>
+      <div><dt>Focus</dt><dd>Multi-agent systems · Agent infra · Voice AI</dd></div>
+      <div><dt>Also owns</dt><dd>AWS (EC2) · Azure · Docker · CI/CD</dd></div>
+      <div><dt>Studying</dt><dd>BS AI, Bahria University (2024 - 2028)</dd></div>
     </dl>
   </section>
 
@@ -241,18 +241,17 @@
           automated. I work on that whole surface, not just the model call.
         </p>
         <p>
-          At Lythe Labs I built production voice agents and agent tooling: real-time pipelines that stream
-          ASR&nbsp;&rarr;&nbsp;LLM&nbsp;&rarr;&nbsp;TTS over a WebSocket so audio starts playing before the
-          sentence is finished, client-side VAD that decides when a caller has actually stopped talking and cuts
-          playback the moment they start speaking over it, and the tool-calling agent infrastructure underneath. The open-source Voice Agent Starter
-          Kit came out of that work. I also owned the parts nobody volunteers for: CI/CD with automated
-          test integration, the AWS production stack, MCP server development, and test plans for
-          telephony-side tooling.
+          At Lythe Labs I built production voice agents and agent infrastructure across a distributed team:
+          streaming ASR&nbsp;&rarr;&nbsp;LLM&nbsp;&rarr;&nbsp;TTS pipelines over WebSockets (Deepgram, Groq) with client-side VAD
+          and barge-in, tool-calling APIs, a long-running autonomous agent with sandboxed execution and resumable memory,
+          and an evaluation suite tracking latency and token spend. I also contributed to Fraser, an AI product teammate
+          that runs usability simulations with AI personas and turns findings into engineering tickets, and owned
+          AWS (EC2) and Azure deployments, Docker containers, and CI/CD.
         </p>
         <p>
           Previously, I engineered multi-agent systems and production RAG pipelines across healthcare, finance,
-          cybersecurity and education. I'm completing a BS in Artificial Intelligence at Bahria University (BUIC E-8) while conducting undergraduate research in multi-agent architectures,
-          and I publish the tools I need but can't find: Athar (a time-travel multi-agent debugger), Relay (an MCP latency auditor), Crucible (a local multi-agent framework), and ai-cache.
+          cybersecurity and education, and shipped upstream PRs to Arize Phoenix and IBM's docling-core. I'm completing a BS in Artificial Intelligence at Bahria University (2024 - 2028)
+          and publish developer and agent tooling in Python and TypeScript: Athar (time-travel multi-agent debugger), ai-cache (local LLM API cache), mcpie (TypeScript MCP security scanner), KernelDoc (Jupyter/Python environment diagnostics), and Relay.
         </p>
       </div>
 
@@ -264,8 +263,8 @@
             <p>Autonomous planning loops, agent-to-agent coordination, persistent state and memory layers, and evaluation harnesses.</p>
           </li>
           <li>
-            <h4>Agent infrastructure &amp; tooling</h4>
-            <p>Local-first time-travel debuggers, MCP servers, AST latency auditing, and hybrid retrieval layers.</p>
+            <h4>Agent infrastructure &amp; developer tooling</h4>
+            <p>Local-first time-travel debuggers, LLM response caching, MCP security and latency scanners, and zero-dependency diagnostics.</p>
           </li>
           <li>
             <h4>Real-time voice engineering</h4>
@@ -273,11 +272,11 @@
           </li>
           <li>
             <h4>Cloud &amp; DevOps</h4>
-            <p>CI/CD pipelines with automated tests, AWS and GCP production stacks, Docker, release and deploy ownership.</p>
+            <p>AWS (EC2) and Azure deployments, Docker containers, GitHub Actions CI/CD with automated test integration, and release ownership.</p>
           </li>
           <li>
             <h4>Backend &amp; reliability</h4>
-            <p>FastAPI and Flask services, PostgreSQL, pytest regression suites in CI, and defect triage through Jira and Linear.</p>
+            <p>FastAPI and Flask REST APIs, Pydantic validation, PostgreSQL session persistence, AST static analysis, and pytest regression suites.</p>
           </li>
         </ul>
       </div>
@@ -296,9 +295,9 @@
       <article class="skillset">
         <h3>Languages</h3>
         <ul>
-          <li><span class="skill__name">Python</span><span class="skill__note">Agents, backend APIs, automation, data pipelines</span></li>
+          <li><span class="skill__name">Python</span><span class="skill__note">Agents, backend APIs, AST tooling, data pipelines</span></li>
+          <li><span class="skill__name">TypeScript &amp; JavaScript</span><span class="skill__note">MCP security scanners, VS Code extensions, static analysis</span></li>
           <li><span class="skill__name">SQL</span><span class="skill__note">Complex queries, schema design, optimisation</span></li>
-          <li><span class="skill__name">JavaScript</span><span class="skill__note">Frontend scripting, async patterns, Node tooling</span></li>
           <li><span class="skill__name">C++</span><span class="skill__note">Systems fundamentals</span></li>
         </ul>
       </article>
@@ -306,13 +305,13 @@
       <article class="skillset skillset--wide">
         <h3>AI, LLMs &amp; agents</h3>
         <ul>
-          <li><span class="skill__name">Multi-agent systems</span><span class="skill__note">LangGraph, LangChain, autonomous planning loops, coordination</span></li>
+          <li><span class="skill__name">Multi-agent systems</span><span class="skill__note">LangChain, LangGraph, CrewAI, autonomous planning loops, coordination</span></li>
           <li><span class="skill__name">Agent observability</span><span class="skill__note">Time-travel debugging, DAG execution traces, fork &amp; replay (Athar)</span></li>
-          <li><span class="skill__name">Voice agents</span><span class="skill__note">Streaming ASR &rarr; LLM &rarr; TTS, WebSocket transport, VAD and barge-in, latency budgets</span></li>
-          <li><span class="skill__name">MCP</span><span class="skill__note">Model Context Protocol server development and security auditing</span></li>
-          <li><span class="skill__name">RAG</span><span class="skill__note">Embedding pipelines, hybrid retrieval, relevance tuning</span></li>
-          <li><span class="skill__name">LLM APIs</span><span class="skill__note">OpenAI, Anthropic Claude, Groq, Google Gemini</span></li>
-          <li><span class="skill__name">TensorFlow &amp; PyTorch</span><span class="skill__note">CNNs, deep learning training loops</span></li>
+          <li><span class="skill__name">Voice agents</span><span class="skill__note">Streaming ASR &rarr; LLM &rarr; TTS, WebSockets, Deepgram, Groq, VAD &amp; barge-in</span></li>
+          <li><span class="skill__name">MCP &amp; security</span><span class="skill__note">MCP servers, static security auditing (mcpie), AST latency audits (Relay)</span></li>
+          <li><span class="skill__name">RAG &amp; retrieval</span><span class="skill__note">ChromaDB, BM25, Sentence Transformers, Hugging Face, embedding tuning</span></li>
+          <li><span class="skill__name">LLM APIs &amp; local models</span><span class="skill__note">OpenAI, Anthropic Claude, Groq, Google Gemini, Ollama</span></li>
+          <li><span class="skill__name">PyTorch &amp; TensorFlow</span><span class="skill__note">CNNs, deep learning training loops</span></li>
           <li><span class="skill__name">Scikit-learn &amp; XGBoost</span><span class="skill__note">Regression, classification, clustering, recommenders</span></li>
         </ul>
       </article>
@@ -320,30 +319,28 @@
       <article class="skillset">
         <h3>Cloud &amp; DevOps</h3>
         <ul>
-          <li><span class="skill__name">AWS</span><span class="skill__note">Production stack ownership (Lythe Labs)</span></li>
-          <li><span class="skill__name">Google Cloud</span><span class="skill__note">Deployment and managed services for AI workloads</span></li>
-          <li><span class="skill__name">CI/CD</span><span class="skill__note">Pipelines with automated test integration, end to end</span></li>
-          <li><span class="skill__name">Docker &amp; Git</span><span class="skill__note">Containerised services, branching and release workflow</span></li>
+          <li><span class="skill__name">AWS (EC2) &amp; Azure</span><span class="skill__note">Cloud deployments and production stack ownership</span></li>
+          <li><span class="skill__name">GitHub Actions &amp; CI/CD</span><span class="skill__note">Automated test integration and release pipelines, end to end</span></li>
+          <li><span class="skill__name">Docker &amp; Git</span><span class="skill__note">Containerised services, branching and release workflows</span></li>
         </ul>
       </article>
 
       <article class="skillset">
-        <h3>Backend &amp; data</h3>
+        <h3>Backend &amp; real-time</h3>
         <ul>
-          <li><span class="skill__name">FastAPI &amp; Flask</span><span class="skill__note">Async REST services for agent workloads</span></li>
-          <li><span class="skill__name">PostgreSQL &amp; MySQL</span><span class="skill__note">Schema design, session and metadata storage</span></li>
-          <li><span class="skill__name">ChromaDB &amp; SQLite</span><span class="skill__note">Vector and local memory stores for agents</span></li>
-          <li><span class="skill__name">Pandas &amp; NumPy</span><span class="skill__note">Analysis, feature work, reporting pipelines</span></li>
-          <li><span class="skill__name">Streamlit &amp; Looker Studio</span><span class="skill__note">Dashboards and rapid data app delivery</span></li>
+          <li><span class="skill__name">FastAPI &amp; Flask</span><span class="skill__note">Async REST APIs, Pydantic validation, WebSocket streaming</span></li>
+          <li><span class="skill__name">PostgreSQL &amp; MySQL</span><span class="skill__note">Schema design, session persistence and metadata storage</span></li>
+          <li><span class="skill__name">ChromaDB &amp; SQLite (WAL)</span><span class="skill__note">Vector stores, FTS5 hybrid search, local WAL traces and caches</span></li>
+          <li><span class="skill__name">Pandas, NumPy &amp; Streamlit</span><span class="skill__note">Feature pipelines, evaluation dashboards, Looker Studio</span></li>
         </ul>
       </article>
 
       <article class="skillset">
-        <h3>QA &amp; testing</h3>
+        <h3>QA &amp; static analysis</h3>
         <ul>
-          <li><span class="skill__name">pytest &amp; API testing</span><span class="skill__note">Test plans and suites for pipelines and agents</span></li>
-          <li><span class="skill__name">Regression in CI</span><span class="skill__note">Automated test integration on every change</span></li>
-          <li><span class="skill__name">Jira &amp; Linear</span><span class="skill__note">Issue tracking and defect triage across teams</span></li>
+          <li><span class="skill__name">AST static analysis</span><span class="skill__note">Static code and schema auditing for Python and TypeScript</span></li>
+          <li><span class="skill__name">pytest &amp; API testing</span><span class="skill__note">Regression suites, OpenAPI schemas, roundtrip verification</span></li>
+          <li><span class="skill__name">Jira &amp; Linear</span><span class="skill__note">Issue tracking and defect triage across distributed teams</span></li>
         </ul>
       </article>
     </div>
@@ -354,14 +351,14 @@
     <div class="section__head">
       <span class="eyebrow">03 / Selected work</span>
       <h2 class="section__title">Four problems worth explaining.</h2>
-      <p class="section__note">Every entry links to real source, including three published packages on PyPI.</p>
+      <p class="section__note">Every entry links to real source, including four packages on PyPI, one on npm, and a VS Code extension.</p>
     </div>
 
     <ol class="cases">
       <li class="case">
         <div class="case__index">
           <span class="case__num">01</span>
-          <span class="tag tag--accent">On PyPI</span>
+          <span class="tag tag--accent">PyPI · 680+</span>
         </div>
         <div class="case__main">
           <h3 class="case__title">Athar</h3>
@@ -373,7 +370,7 @@
             <div><dt>Role</dt><dd>Author. Tracer SDK, dynamic replay runtime, local web UI, and LangChain/LangGraph adapters.</dd></div>
             <div><dt>Problem</dt><dd>Debugging multi-agent loops is slow and stochastic: when an agent fails on step 6 of 10, adding logs and re-running from scratch burns hundreds of thousands of tokens, wastes API credits, and risks non-deterministic divergence. Meanwhile, cloud observability platforms require sending private prompts and customer data to external vendors.</dd></div>
             <div><dt>Approach</dt><dd>Record execution DAGs, prompts, tool calls, and state snapshots locally using SQLite Write-Ahead Logging (WAL) and deterministic SHA-256 state hashing. When an agent goes off track, developers scrub through the visual execution timeline in the local web UI, mutate the prompt, state, or tool output at the exact failure node, and trigger replay to resume downstream execution without re-running prior nodes.</dd></div>
-            <div><dt>Outcome</dt><dd>Published to PyPI as <code>athar</code>. Zero cloud fees, zero vendor lock-in, and instant side-by-side branch diffing comparing token latency, API costs, and execution paths.</dd></div>
+            <div><dt>Outcome</dt><dd>Published to PyPI as <code>athar</code> (680+ downloads). Zero cloud fees, zero vendor lock-in, and instant side-by-side branch diffing comparing token latency, API costs, and execution paths.</dd></div>
           </dl>
           <ul class="stack"><li>Python</li><li>FastAPI</li><li>SQLite WAL</li><li>LangChain</li><li>LangGraph</li><li>PyPI</li></ul>
           <div class="case__links">
@@ -392,24 +389,28 @@
       <li class="case">
         <div class="case__index">
           <span class="case__num">02</span>
-          <span class="tag tag--accent">Open source</span>
+          <span class="tag tag--accent">PyPI · 4.9k+</span>
         </div>
         <div class="case__main">
-          <h3 class="case__title">Crucible</h3>
+          <h3 class="case__title">ai-cache</h3>
           <p class="case__summary">
-            A multi-agent framework that runs entirely on your machine: hybrid retrieval over
-            SQLite, local models through Ollama, zero core dependencies.
+            Transparent, cost-aware local caching layer for OpenAI, Anthropic, and Gemini APIs
+            that cuts latency and token spend without changing application code.
           </p>
           <dl class="case__detail">
-            <div><dt>Role</dt><dd>Author. Framework design, memory layer, retrieval.</dd></div>
-            <div><dt>Problem</dt><dd>Most agent frameworks assume a hosted vector database and a deep dependency tree. That's fine for a demo and painful for anything that needs to be reproducible, private, or still working in six months.</dd></div>
-            <div><dt>Approach</dt><dd>Memory in plain SQLite with hybrid BM25 + embedding retrieval, so keyword and semantic matches both land; local model support via Ollama; and a hard rule of no core dependencies.</dd></div>
-            <div><dt>Outcome</dt><dd>Agent workflows that are self-hosted end to end and reproducible. No external services to sign up for, nothing to drift out from under the run.</dd></div>
+            <div><dt>Role</dt><dd>Author. SDK interception hooks, canonical request-key hashing, streaming chunk replay, cost-accounting CLI, and pluggable storage backends.</dd></div>
+            <div><dt>Problem</dt><dd>Test suites, evaluation sweeps, and prompt iterations replay the same LLM prompts over and over, paying full token fees and waiting seconds per call. Naive dictionary caches miss on transport noise (<code>timeout</code>, <code>extra_headers</code>, request IDs), collide across response-shaping parameters, or break streaming callers.</dd></div>
+            <div><dt>Approach</dt><dd>Hooks directly beneath provider SDKs via one-line setup (<code>ai_cache.enable()</code>). Normalizes Pydantic models, enums, dataclasses, and SDK sentinels into deterministic keys while excluding volatile transport fields; records streamed chunks and replays them on hits with the exact SDK response type; and tracks dollar and token savings in SQLite (with optional memory and Redis backends).</dd></div>
+            <div><dt>Outcome</dt><dd>4,900+ downloads on PyPI with zero runtime dependencies. Repeated calls resolve locally in ~0.2&nbsp;ms, paired with an inspectable CLI (<code>stats</code>, <code>explain</code>, <code>prune</code>, <code>export</code>).</dd></div>
           </dl>
-          <ul class="stack"><li>Python</li><li>SQLite</li><li>BM25 + embeddings</li><li>Ollama</li><li>Multi-agent</li></ul>
+          <ul class="stack"><li>Python</li><li>SQLite</li><li>OpenAI / Anthropic / Gemini</li><li>Redis</li><li>PyPI</li></ul>
           <div class="case__links">
-            <a class="link-out" href="https://github.com/Abdur-Rafay-AR/crucible" target="_blank" rel="noopener">
+            <a class="link-out" href="https://github.com/Abdur-Rafay-AR/ai-cache" target="_blank" rel="noopener">
               <svg class="ico" aria-hidden="true"><use href="#i-github"/></svg>Source
+              <svg class="ico ico--sm" aria-hidden="true"><use href="#i-diagonal"/></svg>
+            </a>
+            <a class="link-out" href="https://pypi.org/project/ai-cache/" target="_blank" rel="noopener">
+              <svg class="ico" aria-hidden="true"><use href="#i-package"/></svg>ai-cache
               <svg class="ico ico--sm" aria-hidden="true"><use href="#i-diagonal"/></svg>
             </a>
           </div>
@@ -419,6 +420,37 @@
       <li class="case">
         <div class="case__index">
           <span class="case__num">03</span>
+          <span class="tag tag--accent">On npm</span>
+        </div>
+        <div class="case__main">
+          <h3 class="case__title">mcpie <span class="case__org">Arclat</span></h3>
+          <p class="case__summary">
+            Zero-dependency TypeScript static security scanner for MCP servers, built in the
+            shape of <code>npm audit</code> to catch tool poisoning, credential leaks, and rug pulls.
+          </p>
+          <dl class="case__detail">
+            <div><dt>Role</dt><dd>Author. Multi-client config discovery, static TypeScript/JS/Python extractor, 8-rule security engine, semantic lockfile detector, and SARIF/CI outputs.</dd></div>
+            <div><dt>Problem</dt><dd>MCP servers are installed by name with full local trust, and the protocol never re-prompts when a tool description silently changes. A malicious or misconfigured server can hide invisible Unicode prompt-injection instructions, shadow sibling servers, pass env secrets to the model, or execute shell input.</dd></div>
+            <div><dt>Approach</dt><dd>Auto-discovers servers across Claude Desktop, Cursor, VS Code, Windsurf, and Zed and scans source files statically without executing untrusted servers or install scripts. Evaluates eight documented rules (<code>MS-001</code> to <code>MS-008</code>) covering tool poisoning, cross-server shadowing, broad filesystem roots, unscoped shell exec, secret egress, typosquatting, and semantic drift against <code>mcpie-lock.json</code>.</dd></div>
+            <div><dt>Outcome</dt><dd>Published to npm as <code>@arclat-ai/mcpie</code> with zero runtime dependencies and Apache-2.0 license. Outputs A&ndash;F security grades plus JSON, PR Markdown, and SARIF for GitHub's Security tab.</dd></div>
+          </dl>
+          <ul class="stack"><li>TypeScript</li><li>MCP</li><li>Static Analysis</li><li>SARIF</li><li>CI/CD</li><li>npm</li></ul>
+          <div class="case__links">
+            <a class="link-out" href="https://github.com/arclat-ai/mcpie" target="_blank" rel="noopener">
+              <svg class="ico" aria-hidden="true"><use href="#i-github"/></svg>Source
+              <svg class="ico ico--sm" aria-hidden="true"><use href="#i-diagonal"/></svg>
+            </a>
+            <a class="link-out" href="https://www.npmjs.com/package/@arclat-ai/mcpie" target="_blank" rel="noopener">
+              <svg class="ico" aria-hidden="true"><use href="#i-package"/></svg>@arclat-ai/mcpie
+              <svg class="ico ico--sm" aria-hidden="true"><use href="#i-diagonal"/></svg>
+            </a>
+          </div>
+        </div>
+      </li>
+
+      <li class="case">
+        <div class="case__index">
+          <span class="case__num">04</span>
           <span class="tag tag--accent">Open source</span>
         </div>
         <div class="case__main">
@@ -442,73 +474,55 @@
           </div>
         </div>
       </li>
-
-      <li class="case">
-        <div class="case__index">
-          <span class="case__num">04</span>
-          <span class="tag tag--accent">On PyPI</span>
-        </div>
-        <div class="case__main">
-          <h3 class="case__title">Relay <span class="case__org">Arclat</span></h3>
-          <p class="case__summary">
-            An MCP server that audits Python voice-agent codebases for the async mistakes that
-            quietly add latency to a phone call.
-          </p>
-          <dl class="case__detail">
-            <div><dt>Role</dt><dd>Author. AST analysis, MCP server, packaging and release.</dd></div>
-            <div><dt>Problem</dt><dd>Voice agents live or die on response time, and the worst offenders are invisible in review: one blocking call inside an async path, awaits that should have run in parallel, a tool chain doing three round trips where one would do.</dd></div>
-            <div><dt>Approach</dt><dd>Static analysis at the AST level rather than runtime profiling, exposed as an MCP server so the audit runs inside the assistant's own tool loop, so the agent can inspect the codebase it's working on.</dd></div>
-            <div><dt>Outcome</dt><dd>Published to PyPI as <code>relay-arclat</code>. Latency review becomes an automated pass instead of a careful read-through.</dd></div>
-          </dl>
-          <ul class="stack"><li>Python</li><li>MCP</li><li>AST analysis</li><li>asyncio</li><li>PyPI</li></ul>
-          <div class="case__links">
-            <a class="link-out" href="https://github.com/arclat-ai/relay-mcp" target="_blank" rel="noopener">
-              <svg class="ico" aria-hidden="true"><use href="#i-github"/></svg>Source
-              <svg class="ico ico--sm" aria-hidden="true"><use href="#i-diagonal"/></svg>
-            </a>
-            <a class="link-out" href="https://pypi.org/project/relay-arclat/" target="_blank" rel="noopener">
-              <svg class="ico" aria-hidden="true"><use href="#i-package"/></svg>relay-arclat
-              <svg class="ico ico--sm" aria-hidden="true"><use href="#i-diagonal"/></svg>
-            </a>
-          </div>
-        </div>
-      </li>
     </ol>
 
     <h3 class="micro-title micro-title--spaced">Also built</h3>
     <ul class="mini-grid">
       <li class="mini">
-        <div class="mini__head"><h4>Agent Testing Suite</h4><span class="tag">Open source</span></div>
-        <p>Interactive evaluation dashboard for multi-agent pipelines: instruments latency, token spend and tool invocation frequency to pinpoint bottlenecks.</p>
-        <ul class="stack"><li>Python</li><li>LangChain</li><li>Streamlit</li><li>Observability</li></ul>
-        <a class="link-out" href="https://github.com/lythelab/agent-testing-suite" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#i-github"/></svg>Source<svg class="ico ico--sm" aria-hidden="true"><use href="#i-diagonal"/></svg></a>
-      </li>
-      <li class="mini">
-        <div class="mini__head"><h4>ai-cache</h4><span class="tag tag--accent">On PyPI</span></div>
-        <p>Transparent local caching of LLM responses across OpenAI, Anthropic and Gemini. Intercepts calls to resolve repeated queries locally via SQLite, reducing token costs and test latency.</p>
-        <ul class="stack"><li>Python</li><li>SQLite</li><li>PyPI</li></ul>
+        <div class="mini__head"><h4>KernelDoc</h4><span class="tag tag--accent">PyPI &amp; VS Code</span></div>
+        <p>Zero-dependency Python CLI and VS Code extension that catches Python &amp; Jupyter environment mismatches ("phantom venvs", missing <code>ipykernel</code>, stale kernelspecs, and NumPy 2.x ABI breakages) before you run a cell, in plain English with 1-click fixes. 1,000+ downloads across PyPI, VS Code Marketplace, and Open VSX.</p>
+        <ul class="stack"><li>Python</li><li>TypeScript</li><li>VS Code API</li><li>Jupyter</li><li>PyPI</li></ul>
         <div class="mini__links">
-          <a class="link-out" href="https://github.com/Abdur-Rafay-AR/ai-cache" target="_blank" rel="noopener">
+          <a class="link-out" href="https://github.com/Abdur-Rafay-AR/kerneldoc" target="_blank" rel="noopener">
             <svg class="ico" aria-hidden="true"><use href="#i-github"/></svg>Source
             <svg class="ico ico--sm" aria-hidden="true"><use href="#i-diagonal"/></svg>
           </a>
-          <a class="link-out" href="https://pypi.org/project/ai-cache/" target="_blank" rel="noopener">
-            <svg class="ico" aria-hidden="true"><use href="#i-package"/></svg>ai-cache
+          <a class="link-out" href="https://pypi.org/project/kerneldoc/" target="_blank" rel="noopener">
+            <svg class="ico" aria-hidden="true"><use href="#i-package"/></svg>PyPI
+            <svg class="ico ico--sm" aria-hidden="true"><use href="#i-diagonal"/></svg>
+          </a>
+          <a class="link-out" href="https://marketplace.visualstudio.com/items?itemName=AbdurRafay.kerneldoc-vscode" target="_blank" rel="noopener">
+            <svg class="ico" aria-hidden="true"><use href="#i-package"/></svg>VS Code
             <svg class="ico ico--sm" aria-hidden="true"><use href="#i-diagonal"/></svg>
           </a>
         </div>
       </li>
       <li class="mini">
-        <div class="mini__head"><h4>Long-Running Agent</h4><span class="tag">Open source</span></div>
-        <p>Autonomous agent built for weeks of continuous runtime: LLM planning loops, sandboxed code execution, persistent memory and resumable sessions that survive a restart.</p>
-        <ul class="stack"><li>Python</li><li>LangChain</li><li>FastAPI</li></ul>
-        <a class="link-out" href="https://github.com/lythelab/autonomous-agent" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#i-github"/></svg>Source<svg class="ico ico--sm" aria-hidden="true"><use href="#i-diagonal"/></svg></a>
+        <div class="mini__head"><h4>Relay · Arclat</h4><span class="tag tag--accent">PyPI · 800+</span></div>
+        <p>Local MCP server and CLI that audits Python voice-agent and AI-agent codebases at the AST level to surface blocking calls inside async paths, unparallelized awaits, and redundant tool chains without API keys or backends.</p>
+        <ul class="stack"><li>Python</li><li>MCP</li><li>AST Analysis</li><li>asyncio</li><li>PyPI</li></ul>
+        <div class="mini__links">
+          <a class="link-out" href="https://github.com/arclat-ai/relay-mcp" target="_blank" rel="noopener">
+            <svg class="ico" aria-hidden="true"><use href="#i-github"/></svg>Source
+            <svg class="ico ico--sm" aria-hidden="true"><use href="#i-diagonal"/></svg>
+          </a>
+          <a class="link-out" href="https://pypi.org/project/relay-arclat/" target="_blank" rel="noopener">
+            <svg class="ico" aria-hidden="true"><use href="#i-package"/></svg>relay-arclat
+            <svg class="ico ico--sm" aria-hidden="true"><use href="#i-diagonal"/></svg>
+          </a>
+        </div>
       </li>
       <li class="mini">
-        <div class="mini__head"><h4>mcpie</h4><span class="tag">Open source</span></div>
-        <p>Security scanner for MCP servers, in the shape of npm audit. Scans the servers you install and the ones you build for tool poisoning, over-broad permissions, credential exposure and rug pulls. Zero runtime dependencies.</p>
-        <ul class="stack"><li>TypeScript</li><li>MCP</li><li>Static analysis</li></ul>
-        <a class="link-out" href="https://github.com/arclat-ai/mcpie" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#i-github"/></svg>Source<svg class="ico ico--sm" aria-hidden="true"><use href="#i-diagonal"/></svg></a>
+        <div class="mini__head"><h4>Crucible</h4><span class="tag">Open source</span></div>
+        <p>Zero-dependency local multi-agent collaboration engine built on SQLite FTS5 hybrid BM25 + embedding memory, token-budgeted self-compacting recall, and local Ollama models for reproducible self-hosted workflows.</p>
+        <ul class="stack"><li>Python</li><li>SQLite FTS5</li><li>BM25 + Embeddings</li><li>Ollama</li></ul>
+        <a class="link-out" href="https://github.com/Abdur-Rafay-AR/crucible" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#i-github"/></svg>Source<svg class="ico ico--sm" aria-hidden="true"><use href="#i-diagonal"/></svg></a>
+      </li>
+      <li class="mini">
+        <div class="mini__head"><h4>Long-Running Agent</h4><span class="tag">Open source</span></div>
+        <p>Autonomous agent engineered for weeks of continuous runtime: LLM planning loops, sandboxed code execution, persistent memory, and resumable sessions that survive restarts.</p>
+        <ul class="stack"><li>Python</li><li>LangChain</li><li>FastAPI</li><li>Docker</li></ul>
+        <a class="link-out" href="https://github.com/lythelab/autonomous-agent" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#i-github"/></svg>Source<svg class="ico ico--sm" aria-hidden="true"><use href="#i-diagonal"/></svg></a>
       </li>
     </ul>
   </section>
@@ -548,6 +562,10 @@
             <svg class="ico" aria-hidden="true"><use href="#i-github"/></svg>Arize-ai/phoenix
             <svg class="ico ico--sm" aria-hidden="true"><use href="#i-diagonal"/></svg>
           </a>
+          <a class="link-out" href="https://github.com/Arize-ai/phoenix/pull/15561" target="_blank" rel="noopener">
+            PR #15561
+            <svg class="ico ico--sm" aria-hidden="true"><use href="#i-diagonal"/></svg>
+          </a>
         </div>
       </article>
 
@@ -576,6 +594,10 @@
             <svg class="ico" aria-hidden="true"><use href="#i-github"/></svg>docling-project/docling-core
             <svg class="ico ico--sm" aria-hidden="true"><use href="#i-diagonal"/></svg>
           </a>
+          <a class="link-out" href="https://github.com/docling-project/docling-core/commit/c057766" target="_blank" rel="noopener">
+            Commit c057766
+            <svg class="ico ico--sm" aria-hidden="true"><use href="#i-diagonal"/></svg>
+          </a>
         </div>
       </article>
     </div>
@@ -585,37 +607,35 @@
   <section class="section reveal" id="experience">
     <div class="section__head">
       <span class="eyebrow">05 / Experience</span>
-      <h2 class="section__title">Six roles, five countries, one throughline.</h2>
+      <h2 class="section__title">Six roles, distributed teams, one throughline.</h2>
       <p class="section__note">Every role has come down to the same thing: make the model useful, then keep it running.</p>
     </div>
 
     <ol class="roles">
       <li class="role">
-        <div class="role__when"><span class="role__date">Mar 2026 - Sep 2026</span><span class="role__place">San Francisco · Remote</span></div>
+        <div class="role__when"><span class="role__date">Mar 2026 - Sep 2026</span><span class="role__place">San Francisco, CA · Remote</span></div>
         <div class="role__what">
-          <h3>Member of Technical Staff <span class="role__org">Lythe Labs</span></h3>
-          <p>Built and shipped production voice agents, multi-agent systems, and the infrastructure that ran them: system design through deployment, solo, across a distributed remote team.</p>
+          <h3>Member of Technical Staff (Contract) <span class="role__org">Lythe Labs</span></h3>
+          <p>Built and shipped production voice agents, multi-agent systems, and cloud infrastructure from system design through deployment across a distributed remote team.</p>
           <ul class="bullets">
-            <li>Designed and shipped the open-source Voice Agent Starter Kit: a streaming ASR &rarr; LLM &rarr; TTS loop over WebSockets with client-side VAD, barge-in and built-in latency telemetry, cutting voice agent integration time on new projects.</li>
-            <li>Built real-time streaming voice pipelines and tool-calling agent infrastructure, keeping the whole path async so no provider call blocks another.</li>
-            <li>Engineered a long-running autonomous agent supporting weeks of continuous runtime, using LLM planning, sandboxed execution, persistent memory, resumable sessions.</li>
-            <li>Owned CI/CD infrastructure with automated test integration, the AWS production stack, and MCP server development end-to-end.</li>
-            <li>Maintained test plans for voice pipelines and agent systems; triaged failures across telephony tooling and LLM integrations via Jira and Linear.</li>
+            <li>Owned tool-calling APIs, AWS (EC2) and Azure deployments, Docker containers, and CI/CD pipelines across the team.</li>
+            <li>Contributed to Fraser, an AI product teammate that runs usability simulations with AI personas and converts findings into engineering tickets.</li>
+            <li>Built the open-source Voice Agent Starter Kit streaming ASR &rarr; LLM &rarr; TTS over WebSockets (Deepgram, Groq) with client-side VAD and barge-in.</li>
+            <li>Built the Agent Testing Suite evaluation dashboard tracking latency, token spend, and tool-call frequency across multi-agent runs.</li>
+            <li>Engineered a Long-Running Autonomous Agent with LLM planning loops, sandboxed code execution, and resumable memory.</li>
           </ul>
-          <ul class="stack"><li>Voice agents</li><li>LangChain</li><li>FastAPI</li><li>AWS</li><li>CI/CD</li><li>MCP</li></ul>
+          <ul class="stack"><li>Voice agents</li><li>Multi-agent</li><li>FastAPI</li><li>AWS (EC2)</li><li>Azure</li><li>Docker</li><li>CI/CD</li></ul>
         </div>
       </li>
 
       <li class="role">
-        <div class="role__when"><span class="role__date">Jan - Mar 2026</span><span class="role__place">Georgia, USA · Remote</span></div>
+        <div class="role__when"><span class="role__date">Jan 2026 - Mar 2026</span><span class="role__place">Remote</span></div>
         <div class="role__what">
           <h3>AI Intern <span class="role__org">School of AI</span></h3>
-          <p>Delivered AI agent systems independently across healthcare, finance, cybersecurity and education, each end-to-end with minimal supervision.</p>
+          <p>Delivered five multi-agent AI systems end-to-end across healthcare, finance, cybersecurity, and education with minimal supervision.</p>
           <ul class="bullets">
-            <li>Built full-stack multi-agent platforms with persistent memory, voice control, workflow automation and document analysis.</li>
-            <li>Implemented agent-to-agent communication, context-aware task coordination and structured LLM outputs in LangChain.</li>
-            <li>Shipped a medical note structurer for clinical templates, an earnings call analyzer, an incident response assistant, an AI tutoring platform and a collaborative document analyzer.</li>
-            <li>Reported system designs and progress weekly to cross-functional leads across three time zones.</li>
+            <li>Delivered five multi-agent systems end-to-end: a medical note structurer, earnings call analyzer, incident response assistant, AI tutor, and collaborative document analyzer.</li>
+            <li>Implemented agent-to-agent coordination, voice control, and structured LLM outputs in Python and LangChain.</li>
           </ul>
           <ul class="stack"><li>LangChain</li><li>Multi-agent</li><li>Python</li></ul>
         </div>
@@ -627,9 +647,8 @@
           <h3>AI Intern <span class="role__org">AABS</span></h3>
           <p>Built and optimised production RAG pipelines on Groq and ChromaDB, holding low latency at scale without losing retrieval accuracy.</p>
           <ul class="bullets">
-            <li>Optimised retrieval precision through embedding pipeline tuning, chunking strategies, and relevance scoring.</li>
-            <li>Developed PDF chatbots and memory-augmented conversational agents; integrated PostgreSQL for session and metadata storage in multi-agent MLOps workflows.</li>
-            <li>Applied user-intent classification and multi-agent orchestration to route queries accurately, reducing irrelevant LLM responses.</li>
+            <li>Built production RAG pipelines using Groq API and ChromaDB, improving retrieval precision by 40% via embedding tuning.</li>
+            <li>Integrated PostgreSQL session persistence and intent-based multi-agent routing to cut off-topic LLM replies.</li>
           </ul>
           <ul class="stack"><li>Groq</li><li>ChromaDB</li><li>PostgreSQL</li><li>RAG</li></ul>
         </div>
@@ -688,8 +707,8 @@
         <h3 class="micro-title">Education</h3>
         <div class="edu__item">
           <h4>BS Artificial Intelligence</h4>
-          <p class="edu__org">Bahria University, Islamabad (BUIC E-8) <span>·</span> 2024 - Present</p>
-          <p>Undergraduate AI Researcher. AI fundamentals through to deep learning, NLP, computer vision and intelligent systems design, currently conducting research on multi-agent architectures alongside full-time engineering work.</p>
+          <p class="edu__org">Bahria University, Islamabad (BUIC E-8) <span>·</span> 2024 - 2028 (expected)</p>
+          <p>Undergraduate AI Researcher. AI fundamentals through to deep learning, NLP, computer vision and intelligent systems design, conducting research on multi-agent architectures alongside engineering work.</p>
         </div>
       </article>
 
